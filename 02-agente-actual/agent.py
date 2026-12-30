@@ -25,7 +25,7 @@ def logger(**kwargs):
 
 
 # === TOOLS ===
-from .tools import dato_random, ejecutar_rutina
+from tools import dato_random, ejecutar_rutina
 
 
 # === MODEL ===

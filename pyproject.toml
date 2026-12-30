@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Taller progresivo para aprender sobre agentes con Strands"
 readme = "README.md"
 license = {text = "MIT"}
-requires-python = ">=3.8"
+requires-python = ">=3.10"
 authors = [
     {name = "Christian GFV", email = "christiangfv@gmail.com"},
 ]
@@ -22,8 +22,6 @@ classifiers = [
     "Intended Audience :: Education",
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.8",
-    "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
@@ -33,7 +31,7 @@ classifiers = [
 ]
 
 dependencies = [
-    "strands>=0.1.0",
+    "strands-agents[litellm]>=1.0.0",
     "litellm>=1.0.0",
     "python-dotenv>=1.0.0",
     "httpx>=0.25.0",
@@ -64,7 +62,7 @@ packages = ["strands_workshop"]
 
 [tool.ruff]
 line-length = 88
-target-version = "py38"
+target-version = "py310"
 
 [tool.ruff.lint]
 select = [
@@ -86,7 +84,7 @@ ignore = [
 "__init__.py" = ["F401"]
 
 [tool.mypy]
-python_version = "3.8"
+python_version = "3.10"
 warn_return_any = true
 warn_unused_configs = true
 disallow_untyped_defs = true

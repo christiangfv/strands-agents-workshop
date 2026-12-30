@@ -2,8 +2,7 @@
 
 # 🤖 Strands Agents Workshop
 
-[![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![AWS Bedrock](https://img.shields.io/badge/AWS-Bedrock-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/bedrock/)
+[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-christiangfv-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/christiangfv)
@@ -101,9 +100,9 @@ cd 04-agente-planner-executor && python agent.py
 
 ### Prerequisites
 
-- Python 3.8+
+- Python 3.10+
 - Git
-- [OpenRouter API Key](https://openrouter.ai) (free) **or** AWS credentials for Bedrock
+- [OpenRouter API Key](https://openrouter.ai)
 
 ### Installation
 
@@ -127,13 +126,10 @@ cp .env.example .env
 ### Environment Variables
 
 ```env
-# Option A: OpenRouter (recommended for workshop)
 OPENROUTER_API_KEY=your_key_here
 
-# Option B: AWS Bedrock (production-grade)
-AWS_ACCESS_KEY_ID=your_key
-AWS_SECRET_ACCESS_KEY=your_secret
-AWS_DEFAULT_REGION=us-east-1
+# Optional: only for the weather tool
+OPENWEATHER_API_KEY=
 ```
 
 ### Verify Installation
@@ -212,9 +208,6 @@ pytest
 
 # With coverage report
 pytest --cov=strands_workshop --cov-report=html
-
-# Specific level
-pytest tests/test_01_agente_simple/
 ```
 
 ---
@@ -253,7 +246,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 - [Strands SDK](https://github.com/strands-agents/sdk-python) — the agent framework
 - [OpenRouter](https://openrouter.ai) — multi-model API access
-- [AWS Bedrock](https://aws.amazon.com/bedrock/) — production LLM infrastructure
 
 ---
 
@@ -261,6 +253,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 **⭐ If this helped you, star it on GitHub!**
 
-*Tags: `ai-agents` `strands` `planner-executor` `aws-bedrock` `llm` `python` `workshop` `tutorial`*
+*Tags: `ai-agents` `strands` `planner-executor` `llm` `python` `workshop` `tutorial`*
 
 </div>

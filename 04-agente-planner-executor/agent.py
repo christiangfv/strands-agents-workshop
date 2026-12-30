@@ -25,7 +25,7 @@ def logger(**kwargs):
 
 
 # === HERRAMIENTAS ===
-from .tools import buscar_clima, calcular, buscar_pokemon, contar_chiste, traducir_texto, ejecutar_plan
+from tools import buscar_clima, calcular, buscar_pokemon, contar_chiste, traducir_texto, ejecutar_plan
 
 # === MODEL ===
 
